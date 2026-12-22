@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files & secrets (NEVER commit real credentials)
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-local.properties
+
+# Maven / Java build artifacts
+backend/target/
+*.log
+
+# IDE / OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
